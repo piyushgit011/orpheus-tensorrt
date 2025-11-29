@@ -1,0 +1,41 @@
+# Orpheus TTS with TensorRT-LLM for RTX 4090
+# Optimized for FP8 quantization
+
+# Core dependencies
+torch>=2.1.0
+transformers>=4.40.0
+accelerate>=0.27.0
+safetensors>=0.4.0
+
+# TensorRT-LLM - Install from NVIDIA PyPI
+# pip install tensorrt_llm -U --pre --extra-index-url https://pypi.nvidia.com
+tensorrt>=10.0.0
+# tensorrt-llm  # Uncomment after installing from nvidia index
+
+# SNAC Audio Codec for Orpheus
+snac>=1.0.0
+
+# Audio processing
+soundfile>=0.12.0
+scipy>=1.11.0
+numpy>=1.24.0
+
+# Server dependencies
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+aiohttp>=3.9.0
+websockets>=12.0
+pydantic>=2.0.0
+sse-starlette>=2.0.0
+
+# Streaming and async
+httpx>=0.26.0
+
+# Utilities
+huggingface_hub>=0.20.0
+tqdm>=4.66.0
+pyyaml>=6.0.0
+python-dotenv>=1.0.0
+
+# Optional: ModelOpt for better FP8 quantization
+# pip install nvidia-modelopt
